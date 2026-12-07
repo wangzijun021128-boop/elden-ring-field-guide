@@ -154,6 +154,31 @@ input[type="checkbox"] { appearance: auto; accent-color: var(--gold); width: 1re
 .empty-state { padding: 1rem 1.15rem; border: 1px dashed var(--line); border-radius: .3rem; }
 
 .overview { border-bottom: 0; }
+
+.weapons .section-heading { align-items: baseline; flex-wrap: wrap; }
+.weapon-map { font-size: .95rem; }
+.weapon-region { margin: 1.6rem 0 .2rem; font: 700 1.35rem/1.45 var(--heading); }
+.weapon-intro { margin-bottom: .9rem; color: var(--muted); }
+.weapon-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem), 1fr)); gap: .85rem; align-items: start; }
+.weapon-card { padding: 1rem 1.15rem; background: var(--surface); border: 1px solid var(--line); border-radius: .3rem; }
+.weapon-card header { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: .1rem .5rem; }
+.weapon-stage { grid-column: 1 / -1; color: var(--muted); font-size: .9rem; }
+.weapon-card h4 { margin: 0; color: var(--text); font: 700 1.5rem/1.45 var(--heading); }
+.weapon-build { color: var(--gold); font-size: .95rem; }
+.weapon-pick { margin: .6rem 0; }
+.weapon-card dl { margin: 0 0 .8rem; font-size: .95rem; }
+.weapon-card dl div { display: flex; gap: .7rem; }
+.weapon-card dt { color: var(--muted); min-width: 4em; }
+.weapon-card dd { margin: 0; }
+.weapon-card details { border-top: 1px solid var(--line); }
+.weapon-card summary { padding: .7rem 0 .1rem; min-height: 2.75rem; cursor: pointer; color: var(--gold); font-weight: 600; }
+.weapon-card ol { padding-left: 1.5rem; }
+.weapon-card li + li { margin-top: .45rem; }
+.weapon-card li::marker { color: var(--gold); }
+@media (max-width: 690px) {
+  .nav { overflow-x: auto; max-width: 100%; }
+  .nav a { flex-shrink: 0; }
+}
 .overview-grid { display: grid; gap: .55rem; }
 .overview details { border: 1px solid var(--line); border-radius: .28rem; background: var(--surface); }
 .overview summary { display: flex; align-items: center; gap: .55rem; padding: .72rem 1rem; color: var(--text); cursor: pointer; font-weight: 650; list-style: none; }
