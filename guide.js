@@ -11,12 +11,22 @@ const incomplete = document.querySelector("#quest-incomplete");
 const resultCount = document.querySelector("#filter-status");
 const empty = document.querySelector("#no-quests");
 const progress = document.querySelector("#quest-progress");
-const navLinks = [...document.querySelectorAll(".nav a")];
+// Earlier editions stored one check for an entire multi-chapter quest.
+const previousQuestStages = {
+  ranni: ["ranni-tower", "ranni-moon"],
+  manor: ["manor-invite", "manor-contracts", "manor-snow"],
+  "secret-medallion": ["secret-right", "secret-snow"],
+  millicent: ["millicent-arm", "millicent-needle"]
+};
 
 function readProgress() {
   try {
     const stored = JSON.parse(localStorage.getItem(storageKey));
-    return Array.isArray(stored) ? new Set(stored) : new Set();
+    const completed = new Set(Array.isArray(stored) ? stored : []);
+    for (const [oldId, stages] of Object.entries(previousQuestStages)) {
+      if (completed.delete(oldId)) stages.forEach(id => completed.add(id));
+    }
+    return completed;
   } catch {
     return new Set();
   }
@@ -39,7 +49,7 @@ function updateResults() {
   const terms = search.value.normalize("NFKC").trim().toLowerCase().split(/\s+/);
   let matches = 0;
   cards.forEach(({ element, input, content }) => {
-    const locationMatches = !region.value || element.dataset.region === region.value;
+    const locationMatches = !region?.value || element.dataset.region === region.value;
     const statusMatches = !incomplete.checked || !input.checked;
     const searchMatches = terms.every(term => content.includes(term));
     element.hidden = !(locationMatches && statusMatches && searchMatches);
@@ -58,11 +68,13 @@ function restoreProgress() {
   updateResults();
 }
 
-function saveProgress() {
+function saveProgress(event) {
   try {
-    const completed = cards.filter(({ input }) => input.checked)
-      .map(({ input }) => input.dataset.quest);
-    localStorage.setItem(storageKey, JSON.stringify(completed));
+    const { checked, dataset } = event.currentTarget;
+    const completed = readProgress();
+    if (checked) completed.add(dataset.quest);
+    else completed.delete(dataset.quest);
+    localStorage.setItem(storageKey, JSON.stringify([...completed]));
   } catch {
     document.querySelector(".quest-heading p").textContent = "浏览器未允许保存，勾选进度仅在本次打开期间有效。";
   }
@@ -73,16 +85,11 @@ function saveProgress() {
 function updateNavigation() {
   const hash = window.location.hash;
   const quest = cards.find(({ element }) => "#" + element.id === hash)?.element;
-  const active = navLinks.find(link => link.hash === (quest ? "#quests" : hash)) ?? navLinks[0];
-  navLinks.forEach(link => {
-    if (link === active) link.setAttribute("aria-current", "location");
-    else link.removeAttribute("aria-current");
-  });
   if (!quest) return;
 
   if (quest.hidden) {
     search.value = "";
-    region.value = "";
+    if (region) region.value = "";
     incomplete.checked = false;
     updateResults();
   }
@@ -91,10 +98,13 @@ function updateNavigation() {
 }
 
 search.addEventListener("input", updateResults);
-region.addEventListener("change", updateResults);
+region?.addEventListener("change", updateResults);
 incomplete.addEventListener("change", updateResults);
 cards.forEach(({ input }) => input.addEventListener("change", saveProgress));
 window.addEventListener("hashchange", updateNavigation);
+window.addEventListener("pageshow", event => {
+  if (event.persisted) restoreProgress();
+});
 window.addEventListener("storage", event => {
   if (event.key === storageKey || event.key === null) restoreProgress();
 });

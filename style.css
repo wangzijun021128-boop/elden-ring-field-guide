@@ -190,6 +190,21 @@ input[type="checkbox"] { appearance: auto; accent-color: var(--gold); width: 1re
 .footer { border-top: 1px solid var(--line); background: #151813; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.15rem; font-size: .88rem; color: var(--muted); }
 
+.nav a { flex-direction: column; justify-content: center; gap: .12rem; padding-inline: .5rem; line-height: 1.4; }
+.nav a strong { color: inherit; font-weight: 650; }
+.nav a span { color: var(--muted); font-size: .78rem; }
+.chapter-heading h1, .reference-head h1 { color: var(--text); font: 700 clamp(1.95rem, 4vw, 3.1rem)/1.25 var(--heading); }
+.chapter-heading > p { max-width: 28rem; }
+.chapter-library > div + div { border-inline-start: 1px solid var(--line); }
+.chapter-library > div { display: flex; flex-direction: column; }
+.chapter-library > div > a:first-child { flex: 1; border: 0; }
+.chapter-library .library-quests { display: block; min-height: 0; padding-block: .65rem; border-top: 1px solid var(--line); color: var(--gold); font-size: .9rem; }
+.chapter-turn, .page-links { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
+.chapter-turn { justify-content: space-between; padding-block: 1.25rem; }
+.chapter-turn a, .page-links a { padding-block: .4rem; }
+.reference-head { padding-top: 2.75rem; }
+.reference-head .page-links { margin-top: .75rem; }
+
 @media (max-width: 900px) {
   .chapter-heading { align-items: start; flex-direction: column; gap: .3rem; }
 }
@@ -197,7 +212,7 @@ input[type="checkbox"] { appearance: auto; accent-color: var(--gold); width: 1re
   html { scroll-padding-top: 6.5rem; }
   .frame { width: calc(100% - 2rem); }
   .header-inner { grid-template-columns: 1fr auto; gap: 0 .65rem; padding-top: .6rem; }
-  .nav { order: 2; grid-column: 1 / -1; justify-content: space-between; gap: .5rem; min-height: 2.55rem; }
+  .nav { order: 2; grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; min-height: 3.25rem; }
   .nav a { font-size: .88rem; }
   .header-progress { padding: .1rem .45rem; }
   .progress-label { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
@@ -212,6 +227,8 @@ input[type="checkbox"] { appearance: auto; accent-color: var(--gold); width: 1re
   .route-grid a { padding: .75rem .8rem; min-height: 6.55rem; }
   .route-grid a:nth-child(2) { border-inline-end: 0; }
   .route-grid a:nth-child(n + 3) { border-top: 1px solid var(--line); }
+  .chapter-library > div:nth-child(odd) { border-inline-start: 0; }
+  .chapter-library > div:nth-child(n + 3) { border-top: 1px solid var(--line); }
   .step { grid-template-columns: 1.9rem minmax(0, 1fr); margin-left: 0; }
   .step-body h3 { font-size: 1.25rem; }
   .tips-grid, .quest-instructions { grid-template-columns: 1fr; }
