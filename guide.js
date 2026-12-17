@@ -103,6 +103,15 @@ search.addEventListener("input", updateResults);
 region?.addEventListener("change", updateResults);
 incomplete.addEventListener("change", updateResults);
 cards.forEach(({ input }) => input.addEventListener("change", saveProgress));
+// A quest can be linked from several stops in the same chapter.
+document.querySelectorAll('.step a[href^="#quest-"]').forEach(link => {
+  link.addEventListener("click", event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const quest = document.getElementById(link.hash.slice(1));
+    const back = quest?.querySelector('.source a[href^="#"]');
+    if (back) back.href = "#" + link.closest(".step").id;
+  });
+});
 window.addEventListener("hashchange", updateNavigation);
 window.addEventListener("pageshow", event => {
   if (event.persisted) restoreProgress();
