@@ -67,6 +67,8 @@ h3 { font-size: 1.15rem; line-height: 1.45; }
 .route-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); background: var(--surface); border-radius: .35rem; overflow: hidden; }
 .route-grid a { display: grid; align-content: start; gap: .1rem; min-height: 7.35rem; color: var(--muted); text-decoration: none; padding: .9rem 1.18rem 1rem; transition: background-color .15s; }
 .route-grid a:not(:last-child) { border-inline-end: 1px solid var(--line); }
+.chapter .route-grid a:nth-child(4n) { border-inline-end: 0; }
+.chapter .route-grid a:nth-child(n + 5) { border-top: 1px solid var(--line); }
 .route-grid a:hover { background: var(--surface-hover); }
 .route-grid a:focus-visible { outline-offset: -3px; }
 .route-grid strong { font-size: 1.12rem; }
@@ -83,6 +85,12 @@ h3 { font-size: 1.15rem; line-height: 1.45; }
 .step-index { display: grid; place-items: center; inline-size: 1.9rem; block-size: 1.9rem; border-radius: 50%; background: #242519; border: 1px solid #5f5236; color: var(--gold); font: .88rem/1 var(--display); }
 .step-body { max-width: 58rem; }
 .step-body h3 { font: 700 1.42rem/1.45 var(--heading); }
+.step-body > h4 { margin: 1rem 0 .3rem; color: var(--text); font-size: 1.06rem; }
+.along-route { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1.05rem; margin-top: .9rem; padding: .68rem .95rem; background: var(--surface); border-left: 2px solid var(--gold-dark); }
+.along-route strong { flex-basis: 100%; font-size: .93rem; }
+.along-route a { padding-block: .16rem; font-size: .94rem; }
+.along-route a.done { color: var(--muted); }
+.along-route a.done::before { content: "✓ "; color: var(--gold); }
 .step-body > p:not(.source) { margin-top: .55rem; }
 .step-body ol, .step-body ul { margin-block: .45rem .8rem; padding-inline-start: 1.35rem; }
 .step-body li + li { margin-top: .3rem; }
@@ -179,6 +187,15 @@ input[type="checkbox"] { appearance: auto; accent-color: var(--gold); width: 1re
   .nav { overflow-x: auto; max-width: 100%; }
   .nav a { flex-shrink: 0; }
 }
+.journey { list-style: none; margin: 0; padding: 0; }
+.journey li + li { border-top: 1px solid var(--line); }
+.journey a { display: grid; grid-template-columns: 2rem 14rem 1fr; align-items: baseline; gap: 1rem; padding: 1rem .6rem; text-decoration: none; }
+.journey a:hover { background: var(--surface-hover); }
+.journey a span:first-child { font: 1.12rem var(--display); }
+.journey a span:last-child { color: var(--body); font-size: .94rem; }
+.journey a:hover strong { color: var(--gold); }
+.ending-title { margin: 2.5rem 0 1rem; font: 700 1.45rem var(--heading); }
+.overview details ul { margin: 0 0 1rem; padding-inline: 2.5rem 1rem; }
 .overview-grid { display: grid; gap: .55rem; }
 .overview details { border: 1px solid var(--line); border-radius: .28rem; background: var(--surface); }
 .overview summary { display: flex; align-items: center; gap: .55rem; padding: .72rem 1rem; color: var(--text); cursor: pointer; font-weight: 650; list-style: none; }
@@ -224,6 +241,10 @@ input[type="checkbox"] { appearance: auto; accent-color: var(--gold); width: 1re
 @media (max-width: 690px) {
   .frame { width: calc(100% - 2rem); }
   .manual-links { grid-template-columns: 1fr; }
+  .journey a { grid-template-columns: 1.7rem 1fr; gap: .25rem .5rem; padding-inline: 0; }
+  .journey a span:last-child { grid-column: 2; }
+  .along-route a { padding-block: .38rem; }
+  .along-route { gap: .1rem .9rem; }
   .header-progress { padding: .1rem .45rem; }
   .progress-label { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
   .hero { min-height: 24rem; }
@@ -235,7 +256,7 @@ input[type="checkbox"] { appearance: auto; accent-color: var(--gold); width: 1re
   .section { padding-block: 2.4rem 2.25rem; }
   .route-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .route-grid a { padding: .75rem .8rem; min-height: 6.55rem; }
-  .route-grid a:nth-child(2) { border-inline-end: 0; }
+  .route-grid a:nth-child(even) { border-inline-end: 0; }
   .route-grid a:nth-child(n + 3) { border-top: 1px solid var(--line); }
   .chapter-library > div:nth-child(odd) { border-inline-start: 0; }
   .chapter-library > div:nth-child(n + 3) { border-top: 1px solid var(--line); }

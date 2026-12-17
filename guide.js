@@ -1,6 +1,7 @@
 const storageKey = "elden-ring-guide.quests.v1";
 const cards = [...document.querySelectorAll(".quest")].map(element => ({
   element,
+  routeLink: document.querySelector('.along-route a[href="#' + element.id + '"]'),
   input: element.querySelector("[data-quest]"),
   content: element.textContent.normalize("NFKC").toLowerCase()
 }));
@@ -40,7 +41,8 @@ function updateProgress() {
   document.querySelectorAll("[data-progress]").forEach(label => {
     label.textContent = count;
   });
-  cards.forEach(({ input }) => {
+  cards.forEach(({ input, routeLink }) => {
+    routeLink?.classList.toggle("done", input.checked);
     input.nextElementSibling.textContent = input.checked ? "已完成" : "标记完成";
   });
 }

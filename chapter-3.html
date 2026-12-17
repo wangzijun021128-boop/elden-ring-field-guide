@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="亚坛高原与王城的主线路线与本章支线。">
+  <meta name="description" content="从地下河到王城的主线路线与本章支线。">
   <meta name="theme-color" content="#111411">
-  <title>第三章 · 亚坛高原与王城 | 交界地手记</title>
-  <link rel="stylesheet" href="./style.css?v=reference">
-  <script src="./guide.js?v=chapters" defer></script>
+  <title>第三章 · 从地下河到王城 | 交界地手记</title>
+  <link rel="stylesheet" href="./style.css?v=journey">
+  <script src="./guide.js?v=journey" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳到正文</a>
@@ -17,11 +17,11 @@
       <nav class="nav" aria-label="网站导航">
         <a href="./chapter-1.html"><strong>第一章</strong><span>宁姆格福</span></a>
         <a href="./chapter-2.html"><strong>第二章</strong><span>利耶尼亚</span></a>
-        <a href="./chapter-3.html" aria-current="page"><strong>第三章</strong><span>亚坛王城</span></a>
+        <a href="./chapter-3.html" aria-current="page"><strong>第三章</strong><span>地下·王城</span></a>
         <a href="./chapter-4.html"><strong>第四章</strong><span>山顶终局</span></a>
         <a href="./reference.html"><strong>实用指南</strong><span>武器·操作</span></a>
       </nav>
-      <a href="#quests" class="header-progress">本章支线 <strong data-progress>0 / 3</strong></a>
+      <a href="#quests" class="header-progress">本章支线 <strong data-progress>0 / 17</strong></a>
     </div>
   </header>
 
@@ -29,63 +29,160 @@
     <div class="frame">
       <section class="chapter section" id="chapter-3">
         <div class="section-heading chapter-heading">
-          <div><p class="eyebrow">第三章</p><h1>亚坛高原与王城</h1></div>
-          <p>从湖区北上亚坛，在罗德尔找到黄金树下的王座，拿到前往雪山的符节。</p>
+          <div><p class="eyebrow">第三章</p><h1>从地下河到王城</h1></div>
+          <p>想跟完菈妮线，先从雾林下井。直推主线可从第五步上亚坛，再去王城。</p>
         </div>
         <nav class="route-grid" aria-label="第三章路线">
-          <a href="#altus-ascent"><span class="route-index">01</span><strong>迪可达斯</strong><span>选升降机或古遗迹断崖</span></a>
-          <a href="#capital-gate"><span class="route-index">02</span><strong>王城外围</strong><span>过外廓，找东北侧门</span></a>
-          <a href="#leyndell"><span class="route-index">03</span><strong>王城罗德尔</strong><span>沿石龙翼和树根上行</span></a>
-          <a href="#morgott"><span class="route-index">04</span><strong>艾尔登宝座</strong><span>击败蒙葛特，取得洛德符节</span></a>
+          <a href="#siofra"><span class="route-index">01</span><strong>希芙拉河</strong><span>从雾林下井，找布莱泽</span></a>
+          <a href="#caelid"><span class="route-index">02</span><strong>盖利德</strong><span>修好金针，再赴碎星祭典</span></a>
+          <a href="#nokron"><span class="route-index">03</span><strong>诺克隆恩</strong><span>取指头刀，走导水桥</span></a>
+          <a href="#ainsel"><span class="route-index">04</span><strong>安瑟尔河</strong><span>穿过腐败湖，取暗月大剑</span></a>
+          <a href="#altus-ascent"><span class="route-index">05</span><strong>亚坛高原</strong><span>升降机与古遗迹断崖</span></a>
+          <a href="#gelmir"><span class="route-index">06</span><strong>格密尔火山</strong><span>拜访亚兹勒，收官邸委托</span></a>
+          <a href="#capital-gate"><span class="route-index">07</span><strong>王城罗德尔</strong><span>绕过外廓，攀龙翼登王座</span></a>
+          <a href="#sewers"><span class="route-index">08</span><strong>王城地底</strong><span>下井找牢房与癫火封印</span></a>
         </nav>
         <aside class="callout">
           <span class="callout-icon" aria-hidden="true">!</span>
-          <div><strong>王城东北的入口需要两个大卢恩</strong><p>按本攻略走到这里，葛瑞克和蕾娜菈的大卢恩已经够用。先回圆桌厅堂与双指前的恩雅交谈，再去城门。</p></div>
+          <div><strong>交刀前拿魔力对蝎，打拉卡德前交完委托</strong><p>菈妮的任务会影响<a href="#quest-scorpion">赛尔维斯的护符</a>。火山官邸有一封信要等上雪山才能交。只走主线，带两个大卢恩回圆桌见恩雅，再从<a href="#altus-ascent">亚坛高原</a>去王城东北侧门。</p></div>
         </aside>
         <div class="chapter-details">
-          <article class="step" id="altus-ascent">
+          <article class="step" id="siofra">
             <span class="step-index" aria-hidden="true">01</span>
+            <div class="step-body">
+              <h3>希芙拉河 · 从雾林下井，追查诺克隆恩的入口</h3>
+              <ol>
+                <li><strong>两条走法</strong>　想看布莱泽的调查过程，就在亚坛高原激活赐福前走这一段。若红狮子城已经在办祭典，直接去<a href="#caelid">不破大桥</a>找他，地下的祖灵仍能回来打。</li>
+                <li><strong>从井底走到河岸</strong>　宁姆格福雾林的小黄金树旁有座圆顶井屋。乘升降机下井，穿过废墟，沿瀑布旁的石阶找到第二座升降机。上去沿浅水走，点亮「希芙拉河（岸边）」。</li>
+                <li><strong>角骸灵地</strong>　长阶两侧的火光能帮你核对进度。这一层有八座火盆，全部点亮后触碰阶梯尽头的角骸，就能挑战祖灵。东侧悬崖找布莱泽，河中木架高处的商人还卖油壶配方。</li>
+              </ol>
+              <nav class="along-route" aria-label="去红狮子城之前"><strong>去红狮子城之前</strong>
+                <a href="#quest-blaidd-river">布莱泽的调查</a>
+              </nav>
+            </div>
+          </article>
+          <article class="step" id="caelid">
+            <span class="step-index" aria-hidden="true">02</span>
+            <div class="step-body">
+              <h3>盖利德 · 先访瑟利亚，再往红狮子城</h3>
+              <ol>
+                <li><strong>从西边进盖利德</strong>　从水唤村沿路东行，经熏火教堂到盖利德。靠近教堂时留意安娜塔西亚的入侵。想多看一段战士壶的对话，可在祭典开启前先去盖尔坑道侧门。打算坐大升降机上亚坛，顺路去龙墓的法洛斯要塞爬梯取右半符节。</li>
+                <li><strong>艾奥尼亚沼泽</strong>　先去瑟利亚镇南的格威的破屋问金针，再去沼泽中心找老将欧尼尔。把修好的针带到镇后山上的腐败病教堂。米莉森恢复后，记得再去格威的破屋找她。</li>
+                <li><strong>不破大桥</strong>　祭典开启后，桥头传送门直通城内。若广场还是两名首领，先完成<a href="#quest-blaidd-river">布莱泽与瑟濂的对话</a>，或到<a href="#altus-ascent">亚坛高原</a>的地面赐福休息，再回来。和高台上的杰廉说准备好了，穿教堂，乘梯去海滩。</li>
+                <li><strong>碎星拉塔恩</strong>　沿战场上的金色记号召集帮手，借沿路的残骸挡箭。拉塔恩跃起消失后，骑马横向疾跑躲开落地的火球。胜利后先和赐福旁的布莱泽、亚历山大聊完，再回宁姆格福找陨石坑。</li>
+              </ol>
+              <nav class="along-route" aria-label="在盖利德先送金针，祭典后再见战士壶"><strong>先做盖利德这半段，后面再上火山</strong>
+                <a href="#quest-millicent-arm">米莉森的金针</a>
+                <a href="#quest-alexander-lava">战士壶的约定</a>
+              </nav>
+            </div>
+          </article>
+          <article class="step" id="nokron">
+            <span class="step-index" aria-hidden="true">03</span>
+            <div class="step-body">
+              <h3>诺克隆恩 · 重返希芙拉河的上层</h3>
+              <ol>
+                <li><strong>海德要塞西方</strong>　抬头找悬浮的碎岩，沿陨石坑边的岩台逐级落下。穿过屋顶到永恒之城，击败仿身泪滴，沿长桥前行，从左侧缺口进入祖灵森林。</li>
+                <li><strong>屋顶与林地</strong>　从「祖灵森林」赐福跳上屋顶，沿屋脊和残拱进黑夜神域。大坐尸下的宝箱里有猎杀指头刀，需要先为菈妮效力才能开启。林地另有六座火盆，点齐后可挑战祖灵之王。</li>
+                <li><strong>导水桥岔路</strong>　回祖灵森林，沿有水母的崖边下到「导水桥旁断崖」。桥上坐着 D 的弟弟，孪生套装可以先留着。击败英雄石像鬼后，瀑布边的石棺通往<a href="#quest-fia-dream">菲雅所在的深根底层</a>。</li>
+                <li><strong>交刀之前</strong>　要魔力对蝎，先按<a href="#altus-ascent">上高原路线</a>去亚坛取琥珀星光，把护符拿到手再交刀。交刀后得到卡利亚颠倒像，先去湖东书斋倒转塔楼、取死亡的咒痕，再回三姊妹塔。</li>
+              </ol>
+              <nav class="along-route" aria-label="把猎杀指头刀留在背包，先检查护符"><strong>把猎杀指头刀留在背包，先检查护符</strong>
+                <a href="#quest-scorpion">魔力对蝎</a>
+                <a href="#quest-fia-dagger">死亡咒痕与短剑</a>
+              </nav>
+            </div>
+          </article>
+          <article class="step" id="ainsel">
+            <span class="step-index" aria-hidden="true">04</span>
+            <div class="step-body">
+              <h3>安瑟尔河 · 从娇小菈妮到月光祭坛</h3>
+              <ol>
+                <li><strong>蕾娜魔法师塔</strong>　交刀后刷新三姊妹塔区域，去北侧蕾娜塔顶层用传送门。到安瑟尔河主流后先搜石棺边的光点，在赐福连续选三次与娇小菈妮交谈，听到她的委托再走。</li>
+                <li><strong>诺克史黛拉</strong>　沿河穿过乌鲁王朝遗迹，进入永恒之城后走底层河道，在尽头建筑内乘梯到水潭。穿过洞穴打倒灾厄影子，先点亮后方升降机下的腐败湖赐福，再去学院大书库用钥匙开箱。</li>
+                <li><strong>腐败湖与月光祭坛</strong>　带上暗月戒指和缓解腐败的药，踩湖里的机关升起平台，到大回廊下方找石棺。打赢艾丝缇后乘梯上高原，到玛努斯·瑟利斯大教堂的洞底给菈妮戴上戒指。想看布莱泽的后续，领剑后再回菈妮塔门口，最后去找伊吉。</li>
+              </ol>
+              <nav class="along-route" aria-label="月光祭坛收尾"><strong>月光祭坛收尾</strong>
+                <a href="#quest-ranni-underground">暗月戒指与菈妮</a>
+              </nav>
+            </div>
+          </article>
+          <article class="step" id="altus-ascent">
+            <span class="step-index" aria-hidden="true">05</span>
             <div class="step-body">
               <h3>迪可达斯 · 上亚坛有两条路</h3>
               <ol>
                 <li><strong>升降机路线</strong>　第一章海德要塞塔顶有迪可达斯符节（左）。右半在盖利德龙墓的法洛斯要塞，从门口赐福进要塞，穿过蝙蝠房，爬梯后开宝箱。拿齐后回「学院正门口」，调查东北方向的封印，从彼鲁姆大道尽头进入大升降机，高举符节。</li>
                 <li><strong>古遗迹断崖路线</strong>　也可以沿利耶尼亚湖最北端的河谷一直走到「谷底秘村」。爬梯进矿洞，出洞沿崖壁的木平台和升降机向上。打败熔岩土龙马卡尔，乘场地后方升降机到亚坛。</li>
-                <li><strong>可选的拉塔恩祭典</strong>　在亚坛地面赐福休息可开启红狮子城祭典。想继续菈妮线，可回盖利德东南的「不破大桥」，用桥头传送门入城，找广场上方的杰廉开祭，再经教堂后的升降机到海滩传送门。</li>
+                <li><strong>第一次到高原</strong>　在地面赐福休息后回圆桌。先听柯林的打算，再找菲雅问短剑，路过孪生老妪时看看旁边的房间。回到高原，接着去日荫城拿<a href="#quest-millicent-arm">女武神的义手</a>。</li>
               </ol>
+              <nav class="along-route" aria-label="在高原停一站"><strong>在高原停一站</strong>
+                <a href="#quest-yura-church">尤拉的长牙</a>
+                <a href="#quest-goldmask">柯林与金面具</a>
+              </nav>
+            </div>
+          </article>
+          <article class="step" id="gelmir">
+            <span class="step-index" aria-hidden="true">06</span>
+            <div class="step-body">
+              <h3>格密尔火山 · 一条路找魔法师，一条路去官邸</h3>
+              <ol>
+                <li><strong>沸滚河方向</strong>　从近黄金树的山丘往威达姆废墟走，进西侧峡谷，沿沸滚河到莱多要塞。绕到南边熔岩池，找<a href="#quest-alexander-lava">亚历山大</a>。沿山路到遁世者村，先拿「你长得很好看」的唤声泥颅，再到村尾找亚兹勒。</li>
+                <li><strong>官邸方向</strong>　有邀请函就找菈雅传送。想看帕奇用虹彩石引路的插曲，先去「格密尔火山（第1休息站）」以西的崖边查看，再答应加入。也可从休息站沿梯子、绳桥一路上山，经第九休息站旁的气流登顶，沿突出岩石跳到通往官邸的坡道。</li>
+                <li><strong>暂缓觐见</strong>　每交一封信，先和客房的菈雅、贝纳尔、狄亚罗斯以及入口的帕奇谈完，再去做下一封。贝纳尔的目标在王城，塔妮丝的最后一单在巨人山顶。击败拉卡德会中断未交付的委托。</li>
+              </ol>
+              <nav class="along-route" aria-label="先收信、交差，再考虑觐见"><strong>先收信、交差，再考虑觐见</strong>
+                <a href="#quest-sellen-fate">瑟濂与杰廉</a>
+                <a href="#quest-manor">塔妮丝的信</a>
+                <a href="#quest-manor-letters">帕奇与贝纳尔</a>
+                <a href="#quest-rya">菈雅与蛇的羊膜</a>
+              </nav>
             </div>
           </article>
           <article class="step" id="capital-gate">
-            <span class="step-index" aria-hidden="true">02</span>
+            <span class="step-index" aria-hidden="true">07</span>
             <div class="step-body">
               <h3>王城外围 · 从外廓绕到龙装大树守卫</h3>
               <ol>
                 <li><strong>外廓幻影树</strong>　从亚坛大道往东上宽阔的大阶梯，穿过两名大树守卫把守的门，到内侧赐福休整。旁边可拾黄金种子，在路旁石碑拿王城地图。</li>
                 <li><strong>东北侧入口</strong>　从幻影树继续向东北上坡，沿外围道路经过战场，从北面绕向王城东北的石桥。入口前只有一名龙装大树守卫。他举盾引雷时，把翻滚留到盾往下挥的一刻。</li>
-                <li><strong>王城东边城墙</strong>　击败守卫后过桥，走进侧门并乘升降机上楼。若门口仍有封印，检查背包里的大卢恩数量和圆桌恩雅的对话。想先去格密尔火山，可以记下这里的赐福再折返。</li>
+                <li><strong>王城东边城墙</strong>　击败守卫后过桥，走进侧门并乘升降机上楼。若门口仍有封印，检查背包里的大卢恩数量和圆桌恩雅的对话。在赐福旁找<a href="#quest-boc-voice">柏克</a>，再进城。</li>
               </ol>
-            </div>
-          </article>
-          <article class="step" id="leyndell">
-            <span class="step-index" aria-hidden="true">03</span>
-            <div class="step-body">
-              <h3>王城罗德尔 · 在街面找龙翼，在城墙找树根</h3>
+              <h4 id="leyndell">王城罗德尔 · 在街面找龙翼，在城墙找树根</h4>
               <ol>
                 <li><strong>大道旁露台</strong>　从「王城东边城墙」穿过吹奏乐器的使者，沿城墙进建筑，乘梯下到城区。降到宽阔主街后找街边向下的小楼梯，先点中途的「大道旁露台」。</li>
                 <li><strong>王城西边城墙</strong>　从露台继续下楼，穿门能看到远处的弓手和巨大石龙。绕过弓手，沿斜搭在城区上的龙翼往高处爬，从破口进入城墙，再上梯子找赐福。</li>
-                <li><strong>葛孚雷的幻影</strong>　沿西边城墙经过石像鬼，踏上盘向高处的粗树根。树根通到有雾门的大殿。幻影踏地时可跳过冲击，等连斧最后一下结束再回击。获胜后点「黄金树大教堂」。</li>
+                <li><strong>西侧城寨</strong>　先去城墙下方那座和圆桌厅堂布局相同的城寨。一楼有<a href="#quest-manor-letters">贝纳尔委托的红符</a>，二楼能拿到一份<a href="#quest-dung-cell">温床的诅咒</a>。办完再传回城墙。</li>
+                <li><strong>葛孚雷的幻影</strong>　沿西边城墙经过石像鬼，踏上盘向高处的粗树根。树根通到有雾门的大殿。幻影踏地时可跳过冲击，等连斧最后一下结束再回击。获胜后点「黄金树大教堂」。想走律法时代，先取黄金律法原本，按<a href="#quest-goldmask">金面具支线</a>解开雕像之谜。</li>
               </ol>
-            </div>
-          </article>
-          <article class="step" id="morgott">
-            <span class="step-index" aria-hidden="true">04</span>
-            <div class="step-body">
-              <h3>艾尔登宝座 · 从女王闺阁走到黄金树前</h3>
+              <h4 id="morgott">艾尔登宝座 · 从女王闺阁走到黄金树前</h4>
               <ol>
                 <li><strong>先取传说武器</strong>　从黄金树大教堂西侧出口坐升降机下去。沿台阶靠近插在城里的巨型长枪，找栏杆下方能落脚的位置，翻过去沿枪身拾取「古兰桑克斯的雷电」。击败黑剑、王城变成灰城后，这一周目就会错过。</li>
                 <li><strong>女王闺阁</strong>　传送回大教堂，走另一侧阳台的树根上到二楼，出门沿通道到女王闺阁。休整后上长阶，雾门前可找梅琳娜的协战记号。</li>
                 <li><strong>恶兆王蒙葛特</strong>　他的金色短剑出手很快，别急着回击第一刀。等他跳起砸锤后再靠近。半血前后场地会喷出液体，先退开，等地面平静再进攻。</li>
-                <li><strong>洛德符节</strong>　胜利后上阶调查黄金树入口的拒绝之刺，折返在「艾尔登宝座」赐福休息，和梅琳娜交谈取得洛德符节。下一站从王城主街东端的大门出发。</li>
+                <li><strong>洛德符节</strong>　胜利后上阶调查黄金树入口的拒绝之刺，折返在「艾尔登宝座」赐福休息，和梅琳娜交谈取得洛德符节。想回访史东薇尔城或走王城地底，就在这里折返。去雪山时从主街东端的大门出发。</li>
               </ol>
+              <nav class="along-route" aria-label="进城后查两件事，打完蒙葛特再回王座"><strong>进城后查两件事，打完蒙葛特再回王座</strong>
+                <a href="#quest-boc-voice">柏克的心愿</a>
+                <a href="#quest-dung-cell">食粪者的牢门钥匙</a>
+                <a href="#quest-throne">涅斐丽的王座</a>
+              </nav>
+            </div>
+          </article>
+          <article class="step" id="sewers">
+            <span class="step-index" aria-hidden="true">08</span>
+            <div class="step-body">
+              <h3>王城地底 · 从龙翼下的井走到癫火封印</h3>
+              <ol>
+                <li><strong>地底大道旁</strong>　从「大道旁露台」下阶，出门朝龙翼走，翻过左栏落到屋顶，再下到巷子找井。爬梯下井，过鼠群，沿大道进左侧小房点赐福。想开牢房，先从圆桌的食粪者处取得钥匙。</li>
+                <li><strong>管道里的岔路</strong>　出赐福左转，从缺口下去，直走过毒花爬梯是监牢。去底层则在毒花前钻进侧面管道，跳过两个洞，穿铁门爬梯开近路。继续沿楼梯下方的管道走，开通赐福对面的门。</li>
+                <li><strong>往最深处</strong>　从近路走上粗管，跳到下方木台，踢下梯子再从管顶的洞口跳进去。往木板方向走，遇岔路左转，这次落进洞，沿路下梯乘升降机到「弃置恶兆的底层」。<a href="https://www.gamersky.com/handbook/202204/1473271_7.shtml">对照管道岔路图</a>。</li>
+                <li><strong>到门前停下</strong>　击败恶兆之子蒙格，敲开宝箱后的祭坛，沿梁与石棺下到癫火封印。若还在考虑结局，先保留身上的防具，开赐福就能离开。去深根底层也可以直接回导水桥走石棺。</li>
+              </ol>
+              <nav class="along-route" aria-label="两条结局支线"><strong>两条结局支线</strong>
+                <a href="#quest-three-fingers">海妲与三指</a>
+                <a href="#quest-fia-dream">菲雅的梦境</a>
+              </nav>
             </div>
           </article>
         </div>
@@ -94,63 +191,43 @@
 
       <section class="section" id="quests">
         <div class="section-heading quest-heading">
-          <div><h2>第三章支线</h2><p>完成本章的步骤后勾选，进度会保存在当前浏览器。</p></div>
+          <div><h2>第三章支线</h2><p>按相遇顺序排列。做完这一段就能勾选，进度保存在当前浏览器。</p></div>
           <div class="quest-progress">
-            <div><span>已完成</span><strong data-progress aria-live="polite">0 / 3</strong></div>
-            <progress id="quest-progress" value="0" max="3" aria-label="支线完成进度"></progress>
+            <div><span>已完成</span><strong data-progress aria-live="polite">0 / 17</strong></div>
+            <progress id="quest-progress" value="0" max="17" aria-label="支线完成进度"></progress>
           </div>
         </div>
-        <p class="quest-map-link"><a href="https://www.ali213.net/zt/eldenring/map/" target="_blank" rel="noopener">打开中文互动地图</a><span>先对照起点赐福，再按卡片里的地标走。</span></p>
+        <p class="quest-map-link"><a href="https://www.ali213.net/zt/eldenring/map/" target="_blank" rel="noopener">打开中文互动地图</a><span>人物不在时，先听完上一处对话，再坐赐福或传送回来。</span></p>
         <noscript><p>启用 JavaScript 可筛选支线并保存勾选进度。</p></noscript>
         <div class="quest-tools" id="quest-tools" hidden>
           <label class="search"><span class="search-icon" aria-hidden="true"></span><span class="sr-only">搜索支线</span><input id="quest-search" type="search" placeholder="搜索 NPC、地点或奖励"></label>
+          <label class="select"><span class="sr-only">按地区筛选</span><select id="quest-region"><option value="">全部地区</option><option value="siofra">希芙拉河与盖利德</option><option value="nokron">永恒之城与地下河</option><option value="altus-ascent">亚坛与格密尔</option><option value="capital-gate">罗德尔与地底</option></select></label>
           <label class="filter-toggle"><input type="checkbox" id="quest-incomplete"> 仅看未完成</label>
         </div>
         <p class="filter-status" id="filter-status" aria-live="polite"></p>
         <div class="quest-grid">
-          <article class="quest" id="quest-ranni-underground">
+          <article class="quest" data-region="siofra" id="quest-blaidd-river">
             <div class="quest-head">
-              <div><div class="quest-meta"><span>盖利德 · 永恒之城与月光祭坛</span><span class="priority">星星时代</span></div><h3>菈妮 · 从碎星祭典到月光祭坛</h3></div>
-              <label class="quest-check"><input type="checkbox" data-quest="ranni-moon" aria-label="完成菈妮 · 从碎星祭典到月光祭坛"><span>标记完成</span></label>
+              <div><div class="quest-meta"><span>希芙拉河下层</span><span class="priority">想看祭典前对话</span></div><h3>布莱泽 · 从希芙拉河追查群星</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="blaidd-river" aria-label="完成布莱泽 · 从希芙拉河追查群星"><span>标记完成</span></label>
             </div>
             <details class="quest-route">
-              <summary><span class="quest-origin"><strong>从「不破大桥」出发</strong><span>亚坛地面赐福休息后可开启祭典</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <summary><span class="quest-origin"><strong>从雾林的「希芙拉河入口井」下去</strong><span>先去三姊妹塔为菈妮效力</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
               <div class="quest-instructions">
-                <div><h4>祭典与诺克隆恩</h4><ol>
-                  <li>按<a href="#altus-ascent">祭典路线</a>到红狮子城。进入战场时利用残骸挡住大弓的箭，沿场内金色记号召集战友。拉塔恩升空消失时骑马横向疾跑，避开他落地的一击。</li>
-                  <li>胜利后回宁姆格福海德要塞西方，沿悬浮碎石下方的陨石坑逐级降到诺克隆恩。过仿身泪滴、走长桥再转入祖灵森林，从赐福旁跳上屋顶进入黑夜神域，在巨型坐尸下开箱取猎杀指头刀。想收魔力对蝎，先办完赛尔维斯的相关请求，再把刀交给菈妮。</li>
+                <div><h4>在河畔碰头</h4><ol>
+                  <li>经两段升降机到希芙拉河岸边。以长阶旁的角骸灵地为起点，往东北沿崖边找布莱泽，听他讲诺克隆恩的入口。</li>
+                  <li>回湖西北「通往城寨的道路」和伊吉交谈，再去赛尔维斯塔问诺克隆恩，带上他的介绍信回宁姆格福驿站街遗迹。</li>
                 </ol></div>
-                <div><h4>暗月戒指与结局记号</h4><ol>
-                  <li>回三姊妹塔北端的蕾娜魔法师塔，经传送门到安瑟尔河主流。捡娇小菈妮，在此赐福反复选与她交谈，直到她回应。穿过诺克史黛拉，到水潭附近打灾厄影子取得王室钥匙。</li>
-                  <li>到蕾娜菈所在的大书库开上锁的宝箱拿暗月戒指。回到灾厄影子身后的升降机，下到腐败湖，踩石碑旁的机关升起落脚点。抵达大回廊后沿平台下到水道，在尽头进石棺。</li>
-                  <li>打败「黑暗弃子」艾丝缇，经升降机到月光祭坛。往玛努斯·瑟利斯大教堂，在教堂内从洞口沿岩台下去，为菈妮戴上戒指。拾取暗月大剑，最终战后可选她的蓝色记号。</li>
+                <div><h4>让瑟濂解释星辰</h4><ol>
+                  <li>把信交给地下室的瑟濂，得知拉塔恩与群星的关系。回希芙拉河告诉布莱泽，再去盖利德参加祭典。若祭典已经开启，可直接到红狮子城见他。</li>
+                  <li>战后在沙地和他谈话。想知道他为何没来陨石坑，可回无主猎犬的封印监牢听声音，放他出来后再找伊吉。</li>
                 </ol></div>
               </div>
-              <p class="quest-note">承接<a href="./chapter-2.html#quest-ranni">第二章的三姊妹塔</a>。</p>
-              <p class="source"><a href="https://www.gamersky.com/handbook/202205/1480456_2.shtml">菈妮各阶段地图</a></p>
+              <p class="quest-note"><a href="#caelid">回到盖利德的祭典路线</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202205/1480456_2.shtml">相关流程与位置</a><a href="#siofra">返回本段路线</a></p>
             </details>
           </article>
-          <article class="quest" id="quest-manor">
-            <div class="quest-head">
-              <div><div class="quest-meta"><span>亚坛高原 · 格密尔火山</span><span class="priority">击败拉卡德前</span></div><h3>火山官邸 · 完成前两封信</h3></div>
-              <label class="quest-check"><input type="checkbox" data-quest="manor-contracts" aria-label="完成火山官邸 · 完成前两封信"><span>标记完成</span></label>
-            </div>
-            <details class="quest-route">
-              <summary><span class="quest-origin"><strong>从亚坛与菈雅的会合点出发</strong><span>带上利耶尼亚取得的邀请函</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
-              <div class="quest-instructions">
-                <div><h4>进入客房</h4><ol>
-                  <li>坐迪可达斯大升降机上亚坛，就在升降机出口找她。走古遗迹断崖上来的，可去「近黄金树的山丘」赐福旁的卢克斯废墟找她。牵住她的手就能直达官邸。</li>
-                  <li>在大厅向塔妮丝表示加入，用客房钥匙开走廊的会客室，阅读桌上的信。</li>
-                </ol></div>
-                <div><h4>前两封委托</h4><ol>
-                  <li>第一单去宁姆格福习战者的破屋以北，摸地上红符挑战伊修托邦。回报塔妮丝，再读第二封信，到亚坛高原按地图红标挑战莱利。期间可跟帕奇、贝纳尔和菈雅对话，领取他们各自的任务。</li>
-                </ol></div>
-              </div>
-              <p class="quest-note">拿到红信后先收好，上雪山再做<a href="./chapter-4.html#quest-manor-snow">第四章的最后一封委托</a>。</p>
-              <p class="source"><a href="https://www.gamersky.com/handbook/202205/1480456_3.shtml">官邸委托与中断条件</a></p>
-            </details>
-          </article>
-          <article class="quest" id="quest-millicent-arm">
+          <article class="quest" data-region="siofra" id="quest-millicent-arm">
             <div class="quest-head">
               <div><div class="quest-meta"><span>盖利德 · 亚坛高原</span><span class="priority">米莉森前置</span></div><h3>米莉森 · 送针与女武神的义手</h3></div>
               <label class="quest-check"><input type="checkbox" data-quest="millicent-arm" aria-label="完成米莉森 · 送针与女武神的义手"><span>标记完成</span></label>
@@ -162,16 +239,327 @@
                   <li>先在瑟利亚镇南找格威，去艾奥尼亚沼泽中心击败老将欧尼尔拿纯净金针。带回给格威修理，在赐福休息再取回。点燃瑟利亚屋顶三座塔的火盆，沿解封的山路上腐败病教堂，把针交给米莉森。休息后再交谈，回格威的破屋见她。</li>
                 </ol></div>
                 <div><h4>到亚坛送义手</h4><ol>
-                  <li>在亚坛的近黄金树的山丘找她。到日荫城西侧城墙，从尊腐骑士守着的房间取女武神的义手交给她。到风车村高处击败神皮使徒，休息后与她对话。</li>
+                  <li>在亚坛的近黄金树的山丘找她。到日荫城西侧城墙，从尊腐骑士守着的房间取女武神的义手交给她。到风车村高处击败神皮使徒，休息后与她对话。回格威的破屋，可以向他学习祷告「虫丝」。</li>
                 </ol></div>
               </div>
               <p class="quest-note">在风车村与她谈完，下一站是<a href="./chapter-4.html#quest-millicent">第四章的古遗迹降雪谷</a>。</p>
-              <p class="source"><a href="https://wiki.biligame.com/eldenring/米莉森支线">米莉森的位置与金针分歧</a></p>
+              <p class="source"><a href="https://wiki.biligame.com/eldenring/米莉森支线">米莉森的位置与金针分歧</a><a href="#caelid">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="siofra" id="quest-alexander-lava">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>盖利德 → 格密尔火山</span><span class="priority">决斗前的约定</span></div><h3>亚历山大 · 从祭典沙地到火山熔岩</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="alexander-lava" aria-label="完成亚历山大 · 从祭典沙地到火山熔岩"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>从拉塔恩战场的赐福出发</strong><span>先和沙地上收集残骸的战士壶谈话</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>从沙地回到湖区</h4><ol>
+                  <li>祭典前可从宁姆格福一侧进盖尔坑道侧门见他。祭典已开就到红狮子城广场找他。打赢拉塔恩后，在战场赐福附近聊到重复。</li>
+                  <li>若在卡利亚书斋南边、壶村上方山崖又看到他卡住，先投油壶，再朝背后重击。油壶配方在希芙拉河商人出售的流浪战士的制作笔记【17】里。</li>
+                </ol></div>
+                <div><h4>到熔岩里找他</h4><ol>
+                  <li>沿沸滚河穿过峡谷，经过莱多要塞往南绕到熔岩池。避开或打倒熔岩土龙，从岩石上靠近泡在熔岩中的亚历山大，聊到拿到壶头罩。</li>
+                  <li>湖区脱困的场景可能跳过。只要他已经在火山，直接在这里谈完即可。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note"><a href="./chapter-4.html#quest-alexander-duel">第四章的龙教堂决斗</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202205/1480456_13.shtml">相关流程与位置</a><a href="#caelid">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="nokron" id="quest-scorpion">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>亚坛大道的三叉口</span><span class="priority">交猎杀指头刀前</span></div><h3>赛尔维斯 · 换取魔力对蝎</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="scorpion" aria-label="完成赛尔维斯 · 换取魔力对蝎"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>先听赛尔维斯说完他的秘密</strong><span>背包里有刀也可以先留着</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>绕去亚坛取星光</h4><ol>
+                  <li>从迪可达斯大升降机或古遗迹断崖上亚坛。在「亚坛大道的三叉口」东北侧，沿崖壁寻找能走入的窄谷，到雕像下方搜刮闪光点，确认拿到的是「琥珀星光」。</li>
+                </ol></div>
+                <div><h4>交给正确的人</h4><ol>
+                  <li>回赛尔维斯魔法师塔交出琥珀星光，继续对话，确认护符栏里已经有「魔力对蝎」。若还没有秘密选项，先检查第二章的药水和傀儡步骤。</li>
+                  <li>之后他可能再交给你琥珀色药水。想继续菈妮路线，就把猎杀指头刀交给菈妮，避开递药的选项。交刀后赛尔维斯的这项奖励会关闭。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note"><a href="./chapter-2.html#quest-seluvis">第二章的药水与傀儡</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202205/1480456_15.shtml">相关流程与位置</a><a href="#nokron">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="nokron" id="quest-fia-dagger">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>圆桌厅堂 → 利耶尼亚神授塔</span><span class="priority">死王子前置</span></div><h3>菲雅与 D · 归还短剑，取得死亡咒痕</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="fia-dagger" aria-label="完成菲雅与 D · 归还短剑，取得死亡咒痕"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>在亚坛高原休息后回圆桌</strong><span>带着菈妮交给你的卡利亚颠倒像</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>圆桌的短剑</h4><ol>
+                  <li>接受菲雅的拥抱，密谈并听她的请求。拿到侵蚀短剑后交给大厅的 D。坐赐福刷新，往铁匠身后的走廊尽头找新打开的房间。</li>
+                  <li>和菲雅谈完，收好孪生套装。若她已经离开圆桌，可先到深根底层确认她的位置。</li>
+                </ol></div>
+                <div><h4>倒过来的书斋</h4><ol>
+                  <li>把猎杀指头刀交给菈妮后取得卡利亚颠倒像。到湖东卡利亚书斋，在入口书桌的台座使用它。</li>
+                  <li>沿颠倒的窗台、吊灯和横梁落到升降台，过神授桥登上利耶尼亚神授塔，在塔顶拾取「死亡的咒痕」。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note"><a href="#quest-fia-dream">深根底层的死王子宝座</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202203/1463764_38.shtml">相关流程与位置</a><a href="#nokron">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="nokron" id="quest-ranni-underground">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>盖利德 · 永恒之城与月光祭坛</span><span class="priority">星星时代</span></div><h3>菈妮 · 从碎星祭典到月光祭坛</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="ranni-moon" aria-label="完成菈妮 · 从碎星祭典到月光祭坛"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>从「不破大桥」出发</strong><span>亚坛地面赐福休息后可开启祭典</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>祭典与诺克隆恩</h4><ol>
+                  <li>按<a href="#caelid">祭典路线</a>到红狮子城。进入战场时利用残骸挡住大弓的箭，沿场内金色记号召集战友。拉塔恩升空消失时骑马横向疾跑，避开他落地的一击。</li>
+                  <li>胜利后回宁姆格福海德要塞西方，沿悬浮碎石下方的陨石坑逐级降到诺克隆恩。过仿身泪滴、走长桥再转入祖灵森林，从赐福旁跳上屋顶进入黑夜神域，在巨型坐尸下开箱取猎杀指头刀。想收魔力对蝎，先办完赛尔维斯的相关请求，再把刀交给菈妮。</li>
+                </ol></div>
+                <div><h4>暗月戒指与结局记号</h4><ol>
+                  <li>回三姊妹塔北端的蕾娜魔法师塔，经传送门到安瑟尔河主流。捡娇小菈妮，在此赐福反复选与她交谈，直到她回应。穿过诺克史黛拉，到水潭附近打灾厄影子取得王室钥匙。</li>
+                  <li>到蕾娜菈所在的大书库开上锁的宝箱拿暗月戒指。回到灾厄影子身后的升降机，下到腐败湖，踩石碑旁的机关升起落脚点。抵达大回廊后沿平台下到水道，在尽头进石棺。</li>
+                  <li>打败「黑暗弃子」艾丝缇，经升降机到月光祭坛。往玛努斯·瑟利斯大教堂，在教堂内从洞口沿岩台下去，为菈妮戴上戒指。拾取暗月大剑，最终战后可选她的蓝色记号。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note">承接<a href="./chapter-2.html#quest-ranni">第二章的三姊妹塔</a>。</p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202205/1480456_2.shtml">菈妮各阶段地图</a><a href="#ainsel">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="altus-ascent" id="quest-yura-church">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>玛莉卡第二教堂</span><span class="priority">去雪山前</span></div><h3>尤拉 · 长牙与净血结晶露滴</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="yura-church" aria-label="完成尤拉 · 长牙与净血结晶露滴"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>从「亚坛大道的三叉口」往北</strong><span>先在学院断桥协助尤拉</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>找教堂遗迹</h4><ol>
+                  <li>沿主路向北，留意西侧低一层的教堂废墟，从缓坡绕下。找到倒地的尤拉，听他说完后拾取武器「长牙」。</li>
+                </ol></div>
+                <div><h4>应对入侵</h4><ol>
+                  <li>击败随后入侵的艾琉诺拉，取得艾琉诺拉的双头刀和净血结晶露滴。把露滴调入灵药，可在鲜血君王蒙格倒数施咒前饮用。</li>
+                  <li>如果你已在雪山见到夏玻利利，尤拉本人的对话可能已跳过，仍可回教堂检查入侵。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note"><a href="./chapter-2.html#quest-yura-bridge">第二章的学院断桥</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202202/1462796_8.shtml">相关流程与位置</a><a href="#altus-ascent">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="altus-ascent" id="quest-goldmask">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>亚坛高原 → 王城</span><span class="priority">点燃大锅前</span></div><h3>柯林与金面具 · 解开雕像之谜</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="goldmask" aria-label="完成柯林与金面具 · 解开雕像之谜"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>从「亚坛大道的三叉口」往北</strong><span>先回圆桌听柯林说要离开</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>断桥两端</h4><ol>
+                  <li>在亚坛大道的三叉口以北、地图石碑旁找到柯林。再到穿林大桥，利用桥上的传送门去断桥另一头，找到指向黄金树的金面具。</li>
+                  <li>把位置告诉柯林，回桥边与两人交谈。进入王城后，从西边城墙沿树根旁的小路去竞技场外的悬崖找他们。</li>
+                </ol></div>
+                <div><h4>在官方留言上施法</h4><ol>
+                  <li>打完金色葛孚雷，从黄金树大教堂外的树根爬上二层，绕屋顶从窗口回到殿内，在树枝上拾取黄金律法原本。交给柯林或米利耶，学会「回归性原理」。</li>
+                  <li>备好圣印记，智力凑到 37。由教堂西侧乘梯下去，在拉达冈雕像前的白色留言处施放祷告。读新出现的文字，再把秘密告诉竞技场外的金面具，与柯林交谈。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note"><a href="./chapter-4.html#quest-goldmask-rune">第四章的雪山桥与灰城</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202204/1473271_3.shtml">相关流程与位置</a><a href="#altus-ascent">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="altus-ascent" id="quest-sellen-fate">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>遁世者村 → 大书库</span><span class="priority">两种奖励择一</span></div><h3>瑟濂与杰廉 · 移植源辉石</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="sellen-fate" aria-label="完成瑟濂与杰廉 · 移植源辉石"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>从「起源魔法师」亚兹勒身边出发</strong><span>先在驿站街遗迹拜师</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>找到两位起源魔法师</h4><ol>
+                  <li>绕过格密尔火山南面的遁世者村，和村尾的亚兹勒交谈取得「彗星亚兹勒」。回驿站街遗迹给瑟濂看，答应帮忙，收下瑟利亚封印钥匙。</li>
+                  <li>到盖利德腐败病教堂东北的墓园，攻击大墓碑背后的岩壁。在瑟利亚隐藏洞窟沿结晶下到封印前，开封见卢瑟特，取得「毁灭流星」。</li>
+                </ol></div>
+                <div><h4>移植与选择</h4><ol>
+                  <li>击败拉塔恩后回报瑟濂，去啜泣半岛封印魔女的废墟，从她的真身接过源辉石。回红狮子城教堂找杰廉谈完，再回废墟见他。</li>
+                  <li>在三姊妹塔的傀儡地下室敲开尽头幻影墙，为新身体移植源辉石。刷新后去学院大书库门外。金符帮瑟濂，可回两位起源魔法师处取装备。红符帮杰廉，战后和他交谈可得古龙岩锻造石。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note"><a href="./chapter-2.html#quest-seluvis">第二章的地下室入口</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202205/1480456_10.shtml">相关流程与位置</a><a href="#gelmir">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="altus-ascent" id="quest-manor">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>亚坛高原 · 格密尔火山</span><span class="priority">击败拉卡德前</span></div><h3>火山官邸 · 完成前两封信</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="manor-contracts" aria-label="完成火山官邸 · 完成前两封信"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>从亚坛与菈雅的会合点出发</strong><span>带上利耶尼亚取得的邀请函</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>进入客房</h4><ol>
+                  <li>坐迪可达斯大升降机上亚坛，就在升降机出口找她。走古遗迹断崖上来的，可去「近黄金树的山丘」赐福旁的卢克斯废墟找她。牵住她的手就能直达官邸。</li>
+                  <li>若想看帕奇的虹彩石插曲，先去格密尔火山第一休息站附近的悬崖。之后在大厅向塔妮丝表示加入，用客房钥匙开走廊的会客室，阅读桌上的信。</li>
+                </ol></div>
+                <div><h4>前两封委托</h4><ol>
+                  <li>第一单去宁姆格福习战者的破屋以北，摸地上红符挑战伊修托邦。回报塔妮丝，再读第二封信，到亚坛高原按地图红标挑战莱利。期间可跟帕奇、贝纳尔和菈雅对话，领取他们各自的任务。每次回客房也和狄亚罗斯对话，直到他离开官邸。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note">拿到红信后先收好，上雪山再做<a href="./chapter-4.html#quest-manor-snow">第四章的最后一封委托</a>。</p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202205/1480456_3.shtml">官邸委托与中断条件</a><a href="#gelmir">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="altus-ascent" id="quest-manor-letters">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>火山官邸 → 王城西侧城寨</span><span class="priority">拉卡德与灰城前</span></div><h3>帕奇与贝纳尔 · 两封额外委托</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="manor-letters" aria-label="完成帕奇与贝纳尔 · 两封额外委托"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>从火山官邸客房出发</strong><span>每次向塔妮丝报告后，去找其他人</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>帕奇的信</h4><ol>
+                  <li>完成伊修托邦委托，再向入口附近的帕奇拿信。去古遗迹断崖的熔岩土龙马卡尔场地，若龙还在就先打倒它。</li>
+                  <li>触摸地面红符挑战大角忒拉格斯，取得大山羊套装。回报帕奇，休息后再向他索要酬劳。</li>
+                </ol></div>
+                <div><h4>贝纳尔的信</h4><ol>
+                  <li>完成莱利委托后，在客房接贝纳尔的信。去王城西侧那座布局与圆桌厅堂相似的城寨，在一楼大厅找红符，与贝纳尔一起对付两名目标。</li>
+                  <li>战后回火山官邸交差。给塔妮丝的最后一封红信要到巨人山顶才能完成，先把觐见留到那时。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note"><a href="./chapter-4.html#quest-manor-snow">第四章的雪山红信</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202205/1480456_3.shtml">相关流程与位置</a><a href="#gelmir">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="altus-ascent" id="quest-rya">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>格密尔火山 · 火山官邸</span><span class="priority">想拿信就保留秘药</span></div><h3>菈雅 · 从客房查到艾格蕾教堂</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="rya" aria-label="完成菈雅 · 从客房查到艾格蕾教堂"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>从走廊的客房开始</strong><span>每次交差后回访菈雅和塔妮丝</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>找到隐藏通道</h4><ol>
+                  <li>第一次委托后刷新客房，去会客室对面的房间见菈雅，向塔妮丝问起她。调查走廊右侧第一间房的幻影墙，穿过暗道到牢镇教堂，再回去告诉菈雅。</li>
+                  <li>继续走牢镇，打败艾格蕾教堂的神皮贵族，在祭坛取蛇的羊膜交给菈雅。休息后问塔妮丝她的去向，取得遗忘秘药。</li>
+                </ol></div>
+                <div><h4>保留她的选择</h4><ol>
+                  <li>从艾格蕾教堂乘梯上楼，翻出阳台，沿熔岩边的石路进入对面建筑。留意桥下的小屋，找到独处的菈雅。</li>
+                  <li>想读她留下的信，谈完就离开，保留秘药并让她活着。等第四章击败拉卡德后再回这个房间。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note"><a href="./chapter-4.html#quest-manor-return">第四章的官邸回访</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202205/1480456_3.shtml">相关流程与位置</a><a href="#gelmir">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="capital-gate" id="quest-boc-voice">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>王城东边城墙</span><span class="priority">交泪滴幼体前</span></div><h3>柏克 · 用唤声泥颅回应他</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="boc-voice" aria-label="完成柏克 · 用唤声泥颅回应他"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>从「王城东边城墙」休息后出发</strong><span>带黄金缝衣针和可修改的半神上衣</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>备好两件物品</h4><ol>
+                  <li>到利耶尼亚结缘教堂开箱取针。再沿格密尔火山南线进入遁世者村，从村里的尸体拾取唤声泥颅「你长得很好看」。</li>
+                </ol></div>
+                <div><h4>对柏克使用</h4><ol>
+                  <li>在赐福旁见柏克，带着可修改的半神上衣把针交给他，继续问他对外貌的想法。若想让他留下，先保留泪滴幼体。</li>
+                  <li>站到他身边，从物品栏使用这枚唤声泥颅。再与他交谈，确认刚才的声音是你的心意。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note"><a href="./chapter-2.html#quest-boc-needle">第二章的黄金缝衣针</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202203/1466308.shtml">相关流程与位置</a><a href="#capital-gate">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="capital-gate" id="quest-dung-cell">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>王城地表 → 地底大道</span><span class="priority">灰城前先取城内两份</span></div><h3>食粪者 · 地下牢房与外廓壕沟</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="dung-cell" aria-label="完成食粪者 · 地下牢房与外廓壕沟"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>从「王城东边城墙」出发</strong><span>至少带一份温床的诅咒去圆桌</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>先取城内两份</h4><ol>
+                  <li>从东边城墙乘梯下去，进前方建筑，沿梯子和楼梯上到顶层，搜查椅子上的遗体。另一份在王城西边城墙下方的城寨二楼，找与圆桌食粪者所在房间对应的位置。</li>
+                  <li>带一份到圆桌孪生老妪附近的房间，向红色身影出示，取得下水道监牢钥匙。</li>
+                </ol></div>
+                <div><h4>释放与入侵</h4><ol>
+                  <li>从地底大道旁出门左转，沿大道掉进敞开的井口，过老鼠和大花，爬梯开牢门，叫他离开。回圆桌读留言。</li>
+                  <li>到王城北面的外廓壕沟击退食粪者，再回圆桌听他的要求。若卖虾的流氓已搬到壕沟，推进这段会让他遇害。打算取修复卢恩，就把赛尔维斯的药留给基甸处理。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note"><a href="./chapter-4.html#quest-dung-rune">第四章的五份温床诅咒</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202203/1466344.shtml">相关流程与位置</a><a href="#capital-gate">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="capital-gate" id="quest-throne">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>史东薇尔城</span><span class="priority">击败蒙葛特后</span></div><h3>涅斐丽、肯尼斯与葛托克 · 回王座</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="throne" aria-label="完成涅斐丽、肯尼斯与葛托克 · 回王座"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>回「接肢葛瑞克」赐福</strong><span>从战场往王座大厅走</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>先确认两条前置</h4><ol>
+                  <li>肯尼斯收复海德要塞后，在要塞顶层说过要找合适的君王。涅斐丽已在圆桌楼下收下风暴鹰古王。回圆桌与基甸、涅斐丽把对话说完。</li>
+                </ol></div>
+                <div><h4>在王座大厅领奖</h4><ol>
+                  <li>回葛瑞克战场休息，再进王座大厅。若他们还没移动，去「深处小房间」坐赐福，再从那里步行穿过战场。</li>
+                  <li>和涅斐丽交谈领取一块古龙岩锻造石。若葛托克还活着且已进大厅，他还会出售另一块。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note"><a href="./chapter-2.html#quest-hawk">补做风暴鹰古王</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202205/1480456_7.shtml">相关流程与位置</a><a href="#capital-gate">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="capital-gate" id="quest-three-fingers">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>王城地底 · 癫火封印</span><span class="priority">开门会锁定结局</span></div><h3>海妲与三指 · 在癫火门前做决定</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="three-fingers" aria-label="完成海妲与三指 · 在癫火门前做决定"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>从「弃置恶兆的大教堂」出发</strong><span>击败恶兆王后封印才会解除</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>到门前可以先停下</h4><ol>
+                  <li>击败恶兆之子蒙格，攻击宝箱后的祭坛。沿木梁和墙上的石棺逐层往下，落到底部后开启「癫火封印」赐福。</li>
+                  <li>完成过葡萄任务就能在门边见到海妲。坐赐福听梅琳娜的劝告。想保留各结局选择，点亮赐福后就可以离开。</li>
+                </ol></div>
+                <div><h4>选择接受癫火时</h4><ol>
+                  <li>卸下头、身、手、腿四处防具再与门互动。接受三指后再与海妲交谈、回应她的请求，刷新后可取得癫火圣印记。</li>
+                  <li>在火焰大锅之前接受癫火，梅琳娜会离开。要恢复其他结局，需完成米莉森的协助分支，在龙王场地使用米凯拉的针。解除后本周目无法再次接受癫火。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note"><a href="./chapter-4.html#quest-millicent">第四章的取针路线</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202205/1480456_4.shtml">相关流程与位置</a><a href="#sewers">返回本段路线</a></p>
+            </details>
+          </article>
+          <article class="quest" data-region="capital-gate" id="quest-fia-dream">
+            <div class="quest-head">
+              <div><div class="quest-meta"><span>深根底层 · 死王子宝座</span><span class="priority">潜藏者当道的时代</span></div><h3>菲雅 · 进入死眠梦境</h3></div>
+              <label class="quest-check"><input type="checkbox" data-quest="fia-dream" aria-label="完成菲雅 · 进入死眠梦境"><span>标记完成</span></label>
+            </div>
+            <details class="quest-route">
+              <summary><span class="quest-origin"><strong>从「导水桥旁断崖」出发</strong><span>先拿利耶尼亚神授塔顶的死亡咒痕</span></span><span class="quest-route-toggle"><span class="route-closed">展开走法</span><span class="route-open">收起走法</span></span></summary>
+              <div class="quest-instructions">
+                <div><h4>从瀑布乘棺</h4><ol>
+                  <li>在希芙拉导水桥尽头击败两只英雄石像鬼，进入大瀑布水潭旁的石棺。抵达深根底层，沿巨树根穿过无名永恒之城，爬高到「树根前路」。</li>
+                  <li>进入死王子宝座，击败菲雅的英雄们。见到菲雅后表明愿意接受拥抱，密谈并交出死亡的咒痕。</li>
+                </ol></div>
+                <div><h4>在梦中打败死龙</h4><ol>
+                  <li>休息后继续与她对话，直到她入睡。触碰菲雅进入梦境，击败死龙弗尔桑克斯，醒来后拾取死王子的修复卢恩。</li>
+                  <li>若要看 D 弟弟的后续，可把孪生套装交给导水桥石像鬼前坐着的人，再回宝座和他聊完，刷新后取回装备。</li>
+                </ol></div>
+              </div>
+              <p class="quest-note"><a href="#quest-fia-dagger">短剑与死亡咒痕的拿法</a></p>
+              <p class="source"><a href="https://www.gamersky.com/handbook/202203/1463764_38.shtml">相关流程与位置</a><a href="#sewers">返回本段路线</a></p>
             </details>
           </article>
         </div>
         <p id="no-quests" class="empty-state" hidden>没有找到符合条件的支线。可以试试其他关键词或地区。</p>
-        <p class="source"><a href="https://www.gamersky.com/handbook/202205/1482021.shtml">支线步骤索引</a></p>
+        <p class="source"><a href="https://www.gamersky.com/handbook/202205/1482021.shtml">支线步骤索引</a><a href="https://www.xiaoheihe.cn/app/bbs/link/3521703df4be">流程参考 · 小黑盒「奶蛙也要玩游戏」转载自 floyd23</a></p>
       </section>
       <nav class="chapter-turn" aria-label="翻章"><a href="./chapter-2.html">← 第二章 · 利耶尼亚</a><a href="./chapter-4.html">第四章 · 山顶终局 →</a></nav>
     </div>
